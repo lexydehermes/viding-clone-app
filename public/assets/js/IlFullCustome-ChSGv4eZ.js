@@ -1,0 +1,1 @@
+import{j as s}from"./locale.context-Bju1XK8N.js";import{a as m}from"./CdnIcons-By77GsJA.js";import{I as r}from"./image-cdn-BpH4MOzO.js";const u=({className:o=""})=>s.jsx(r,{className:o,src:m.ilFullCustome,alt:"il-full-custome"});export{u as I};

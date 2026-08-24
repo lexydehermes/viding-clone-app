@@ -1,0 +1,1 @@
+import{X as t}from"./locale.context-Bju1XK8N.js";const c=()=>{var s,r,e;const{props:n}=t(),o=(e=(r=(s=n.session)==null?void 0:s.additional_data)==null?void 0:r.region)==null?void 0:e.currency;return{currencySymbol:(o==null?void 0:o.symbol)??"",currencyCode:(o==null?void 0:o.code)??""}};export{c as u};

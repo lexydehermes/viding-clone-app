@@ -1,0 +1,1 @@
+const a={SUCCESS:"add-on.label.payment-status.success",HALF:"add-on.label.payment-status.half-paid",PENDING:"add-on.label.payment-status.not-paid",ACCEPT:"add-on.label.payment-status.not-paid",FAILED:"add-on.label.payment-status.not-paid"};export{a as P};

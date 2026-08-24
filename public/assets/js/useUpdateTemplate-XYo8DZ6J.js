@@ -1,0 +1,1 @@
+import{u as e}from"./useMutation-Csgh9yML.js";import{a as o}from"./locale.context-Bju1XK8N.js";const r=async t=>{try{return(await o.put(route("invitation-mini.update-template"),t)).data}catch(a){throw a}},u=()=>e({mutationFn:t=>r(t)});export{u};

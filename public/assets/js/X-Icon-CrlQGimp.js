@@ -1,0 +1,1 @@
+import{j as r}from"./locale.context-Bju1XK8N.js";import{i as s}from"./CdnIcons-By77GsJA.js";import{I as t}from"./image-cdn-BpH4MOzO.js";const c=({className:o=""})=>r.jsx(t,{className:o,src:s.x,alt:"x icon"});export{c as X};

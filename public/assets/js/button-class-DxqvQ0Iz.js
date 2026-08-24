@@ -1,0 +1,1 @@
+const e={outline:"cursor-pointer text-sm flex w-full items-center justify-center text-primary border-[1px] rounded-full border-[#E9088A] py-2 px-4 gap-2",primary:"btn-primary text-white cursor-pointer text-sm flex w-full rounded-full items-center justify-center py-2 px-4 gap-2"};export{e as b};

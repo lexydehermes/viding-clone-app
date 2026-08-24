@@ -1,0 +1,1 @@
+import{u as r}from"./useQuery-CJk50pZV.js";import{a as e,z as a}from"./locale.context-Bju1XK8N.js";const i=async()=>{try{return(await e.get(route("invitation-template.gift-registries"))).data}catch{a.error("Gagal mengambil data gift registry.")}},u=()=>r({queryKey:["getAllGiftRegistry"],queryFn:i});export{u};
